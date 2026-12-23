@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "commit": "cff71b948b39b3b6290eb2414de967e1d45b00f9",
   "base": "432d46864626ce14e07eb7715e0408c643ca906a",
-  "generatedAt": "2026-12-22T04:06:00Z",
-  "evidence": "https://github.com/lgriffin/tutors-mono-repo-1/actions/runs/50960324309",
+  "generatedAt": "2026-12-23T04:05:30Z",
+  "evidence": "https://github.com/lgriffin/tutors-mono-repo-1/actions/runs/51234713537",
   "nightly": {
     "result": "failure",
     "jobs": {
